@@ -1,0 +1,7 @@
+{
+  "versionCode": 10,
+  "versionName": "1.5.2",
+  "sizeBytes": 7704148,
+  "sha256": "24ae4d38577206fdcae4d62ca518d70dd2f1f2290e5a12ad59a1a0997e78969b",
+  "notes": "Added automatic app update checks.\nInstall updates directly inside RELAY.tv.\nAdded a manual update check and automatic-check setting.\nDownload verification and device approval protect your existing app."
+}
