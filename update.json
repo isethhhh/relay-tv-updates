@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.5.2",
-  "sizeBytes": 7704148,
-  "sha256": "24ae4d38577206fdcae4d62ca518d70dd2f1f2290e5a12ad59a1a0997e78969b",
-  "notes": "Added automatic app update checks.\nInstall updates directly inside RELAY.tv.\nAdded a manual update check and automatic-check setting.\nDownload verification and device approval protect your existing app."
+  "versionCode": 11,
+  "versionName": "1.5.3",
+  "sizeBytes": 7720532,
+  "sha256": "a97a7dd74bc2212caacccab5ddcff95be018452a9ddd445265ec5624186d08ce",
+  "notes": "Replaced missing movie and series artwork with the RELAY.tv wordmark. Redesigned Settings into seven sections with clear remote focus and value indicators. Added recognizable sidebar icons. Refreshed launcher registration and explicit TV artwork to address stale Fire TV Home icons; Fire OS may still retain cached artwork."
 }
